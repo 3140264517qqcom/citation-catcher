@@ -1,0 +1,45 @@
+{
+  "name": "dsh-citation-catcher",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "引文捕手 — 中文论文参考文献核对 DeepSeek Harness 插件：逐条查询 Crossref，识别 DOI/年份出入，并给出 GB/T 7714 风格建议。",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "citation", "crossref", "gbt7714", "参考文献", "教学培训"],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "tests",
+    "tools",
+    "README.md",
+    "icon.svg",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1 || >=0.4.0-alpha.1 <0.5.0-0",
+    "node": ">=22.19.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/core.test.mjs",
+    "check": "node --check index.js && node --check client.js && node --check src/core.js && node --check src/host-routes.js"
+  }
+}

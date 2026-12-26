@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Citation catcher",
+    "description": "Open 引文捕手 in the left sidebar, paste references (one per line, up to 50), and choose 开始核对 to check each one against public Crossref metadata. Shows verified / mismatch / likely / uncertain / not found status, title similarity, candidates and a GB/T 7714-style suggestion. Not found only means Crossref did not index it, not that the work is fabricated. No history is stored."
+  }
+}

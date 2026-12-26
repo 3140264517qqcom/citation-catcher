@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 赛事运营笔记：仅本机保留，不进入公开仓库
+参赛提交表.md

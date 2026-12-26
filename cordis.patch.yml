@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-citation-catcher
+      name: dsh-citation-catcher
+      config: {}
